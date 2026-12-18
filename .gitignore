@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+backend/models/*.onnx
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.model
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store

@@ -1,0 +1,13 @@
+services:
+  voxsight-api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      VOXSIGHT_MAX_UPLOAD_MB: 500
+      VOXSIGHT_MAX_VIDEO_SECONDS: 120
+      VOXSIGHT_CORS_ORIGINS: "*"
+    volumes:
+      - ./backend/models:/app/models
+      - ./backend/uploads:/app/uploads
+    restart: unless-stopped
